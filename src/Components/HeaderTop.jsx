@@ -6,8 +6,6 @@ import { useSelector } from "react-redux";
 
 export default function HeaderTop() {
   const data = useSelector((state) => state.ecommSlice.cart);
-  console.log(data);
-
   return (
     <div className="mt-[26px] border-b-[2px] border-[#FAFAFB] pb-[14px]">
       <div className="container mx-auto flex items-center justify-between">
